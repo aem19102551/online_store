@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบจองเครื่องมือ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">ระบบจองเครื่องมือ<br>วิทยาลัยการอาชีพนางรอง</h1>
+
+        <form id="bookingForm">
+            <label for="name">ชื่อผู้จอง:</label>
+            <input type="text" id="name" required>
+
+            <label for="tool">เลือกเครื่องมือ:</label>
+            <select id="tool" required>
+                <option value="">-- เลือกเครื่องมือ --</option>
+                <option value="สว่าน">สว่าน</option>
+                <option value="ไขควง">ไขควง</option>
+                <option value="เกียง">เกียง</option>
+                <option value="ต๊อป">ต๊อป</option>
+            </select>
+
+            <label for="date">วันที่จอง:</label>
+            <input type="date" id="date" required>
+
+            <button type="submit">จองเครื่องมือ</button>
+        </form>
+    
+	
